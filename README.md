@@ -1,7 +1,7 @@
 # SupeRR Selector Season 2 · Round 1: Who Delivers When It Matters?
 
 An analytical framework and interactive scouting dashboard identifying the most reliable T20 batters and bowlers under high-pressure match states to inform **Rajasthan Royals' IPL 2027 Auction Strategy**.
-
+ 
 ---
 
 ## Executive Summary
